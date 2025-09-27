@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Autopeli</title>
+</head>
+<body>
+  <div>
+    <button onclick="switchCar('red')">Punainen auto</button>
+    <button onclick="switchCar('yellow')">Keltainen auto</button>
+    <button onclick="switchCar('green')">Vihreä auto</button>
+  </div>
+  <div>R = Restart</div>
+  <div>1, 2, 3 = Tracks</div>
+  <div style="position: relative;">
+    <canvas id="gameCanvas" width="1024" height="1024" style="position: absolute; z-index: 1;"></canvas>
+  </div>
+  <script src="track.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
